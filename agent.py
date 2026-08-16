@@ -1,6 +1,7 @@
 from ollama import chat, ChatResponse
 from tools import add, get_weather
 from tools_schema import tools
+
 # ---------- The Agent Loop ----------
 messages = [
     {"role": "system", "content": "You are a helpful assistant that can use tools. When you have enough info, respond naturally."},
